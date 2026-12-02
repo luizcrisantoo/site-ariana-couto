@@ -1,0 +1,9 @@
+/* Paleta da Dra. Ariana: lilás e roxo da marca nos posts */
+:root {
+  --brand: #7b5a9e; --brand-strong: #5e3f82; --brand-deep: #4a3068; --gold: #e5d0ef; --accent: #b39bd0; --wine: #2e1d40; --wine-deep: #21142f;
+  --bg-1: #fcfafd; --bg-2: #f5eff9; --bg-3: #eadff2; --bg-4: #5e3f82; --bg-5: #543977; --bg-6: #4a3068; --bg-7: #35214b;
+  --text: #261d2e; --text-muted: #574b63; --text-on-dark: #fbf8f6; --text-on-dark-muted: #e8def0; --line: #ebe3f0;
+  --font-title: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
